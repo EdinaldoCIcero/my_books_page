@@ -1,0 +1,38 @@
+[
+    {
+        "id": "livro1",
+        "title": "Noites Proibidas",
+        "genre": "Romance • Drama • Hot",
+        "cover": "assets/capas/livro1.jpeg",
+        "description": "Uma história intensa sobre desejo, segredos e paixão proibida.",
+        "storyFile": "books/livro1.txt"
+    },
+
+    {
+        "id": "livro2",
+        "title": "Entre Desejos",
+        "genre": "Romance • Mistério",
+        "cover": "assets/capas/livro2.jpeg",
+        "description": "Entre sentimentos perigosos e emoções profundas.",
+        "storyFile": "books/livro2.txt"
+    },
+
+    {
+        "id": "livro3",
+        "title": "Sombras do Passado",
+        "genre": "Suspense • Drama",
+        "cover": "assets/capas/livro3.jpeg",
+        "description": "Um mistério que se desvenda através de segredos enterrados.",
+        "storyFile": "books/livro3.txt"
+    },
+    
+    {
+        "id": "livro4",
+        "title": "Corações em Chamas",
+        "genre": "Romance • Aventura",
+        "cover": "assets/capas/livro4.jpeg",
+        "description": "Uma jornada de amor e coragem em meio a desafios.",
+        "storyFile": "books/livro4.txt"
+    }
+
+]
